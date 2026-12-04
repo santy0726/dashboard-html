@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="css/styles.css"> <!-- Conectando con el css -->
+</head>
+<body>
+    <!-- encabezado -> logo y menu de navegación -->
+     <header>
+        <div class="logo">LOGO</div>
+        <nav>
+            <a href="index.html">inicio</a>
+            <a href="#">productos</a>
+            <a href="#">servicios</a>
+            <a href="contacto.html">contacto</a>
+        </nav>
+     </header>
+
+    <section class="titulo-pagina">
+            <img src="https://picsum.photos/700/180?grayscale" align="left">
+            <h1>Titulo principal de la pagina</h1>
+            <p>Subtitulo descriptivo de que explica el valor de tu produccto o servicio</p>
+            <button>Leer más...</button>
+    </section>
+    <!-- dos columas: formluario e infoormacion de contacto y mapa -->
+    <div class="contenedor">
+        <!-- formluario de contacto -->
+        <section class="formulario">
+            <h2>Envianos un mensaj</h2>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre">
+
+                <label for="nombre">Correo Electronico</label>
+                <input type="text" name="correo" id="correo">
+
+                <label for="nombre">Asunto</label>
+                <input type="text" name="asunto" id="asunto">
+
+                <label for="nombre">mensaje</label>
+                <textarea type="text" name="mensaje" id="mensaje" rows="5"></textarea>
+
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <!-- Información de contacto -->
+         <aside class="info-contacto">
+            <h2>Información de contacto</h2>
+            <p><strong>Dirección</strong>Calle falsa 123, Narnia</p>
+            <p><strong>Telefono</strong>+57 3113580180</p>
+            <p><strong>Correo</strong>santygomez334@gmail.com</p>
+            <p><strong>Horario: </strong>Lun a Vier - 8:00 - 17:00</p>
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.3436809598293!2d-75.6378125!3d6.084312499999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4687280dc5a2e7%3A0x288d2512e7d37a03!2sCabalgatas%20Ovidio%20H!5e0!3m2!1ses!2sco!4v1792250646021!5m2!1ses!2sco" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+         </aside>
+    </div>
+
+    <!-- footer pie de pagina -->
+     <footer>
+        <p>&copy;2026 Mi empresa | Terminos | Privacidad | Redes Sociales</p>
+     </footer>
+</body>
+</html>

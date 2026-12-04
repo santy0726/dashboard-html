@@ -1,0 +1,309 @@
+
+/* CONFIGURACION GENERAL */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: #000000;
+    background-color: #fbfcfc;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #013c179d;
+    padding: 15px 30px;
+    border-bottom: 2px solid #cccccc;
+    overflow: hidden;
+}
+
+.logo {
+    float: left;
+    font-size: 25px;
+    color: white;
+}
+
+nav {
+    float: right;
+    margin-right: 100px;
+}
+
+nav a {
+    font-size: 14px;
+    margin-left: 15px;
+    padding: 10px;
+    line-height: 28px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+header button {
+    float: right;
+    margin: 5px;
+    padding: 5px 10px;
+    border: solid 2px #ffffff;
+    border-radius: 15px;
+    background-color: #176d51;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    padding: 20px 35px;
+
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 35px;
+}
+
+/* ARTICULO */
+
+.articulo {
+    grid-column: 1;
+    padding: 15px;
+}
+
+.ruta {
+    font-size: 12px;
+    color: grey;
+    margin-bottom: 20px;
+}
+
+.categoria {
+    background-color: #40edb3;
+    color: black;
+    border: solid 1px;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 11px;
+}
+
+h1 {
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+.autor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.avatar {
+    background-color: #176d51;
+    color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.autor strong {
+    font-size: 12px;
+}
+
+.autor p {
+    font-size: 10px;
+    color: grey;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.imagen-principal {
+    height: 160px;
+    background: #40edb3;
+    background: radial-gradient(circle, #40edb3 0%, #42ffbd 100%);
+    border-radius: 10px;
+    margin: 20px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 80px;
+}
+
+/* TEXTOS DEL ARTICULO */
+
+.articulo p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.articulo h2 {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.consejo {
+    background-color: #42ffbd;
+    border-left: solid 4px #176d51;
+    padding: 15px;
+    margin: 20px 0;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+/* ETIQUETAS */
+
+.etiquetas {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.etiquetas span {
+    background-color: #ededed;
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 11px;
+}
+
+/* BARRA LATERAL */
+
+aside {
+    grid-column: 2;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding-top: 55px;
+}
+
+.caja {
+    background-color: white;
+    border: solid 1px #cccccc;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.caja h3 {
+    font-size: 15px;
+}
+
+.caja p {
+    font-size: 12px;
+}
+
+.caja input {
+    width: 90%;
+    padding: 8px;
+    border: solid 1px #cccccc;
+    border-radius: 8px;
+}
+
+.caja button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    border: none;
+    border-radius: 15px;
+    background-color: #176d51;
+    color: white;
+    cursor: pointer;
+}
+
+.caja button:hover {
+    background-color: #025428;
+}
+
+.dato {
+    background-color: #176d51;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.dato p {
+    font-size: 12px;
+}
+
+/* ARTICULOS RELACIONADOS */
+
+.relacionados {
+    grid-column: 1 / 3;
+    margin-top: 15px;
+}
+
+.relacionados h2 {
+    padding: 5px;
+    font-size: 20px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    overflow: hidden;
+    background-color: white;
+    border: solid 1px #cccccc;
+    border-radius: 15px;
+}
+
+.foto {
+    height: 90px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foto1 {
+    background-color: rgb(211, 30, 211);
+}
+
+.foto2 {
+    background-color: yellowgreen;
+}
+
+.foto3 {
+    background-color: rgb(50, 105, 255);
+}
+
+.foto span {
+    font-size: 50px;
+}
+
+.texto-tarjeta {
+    padding: 10px;
+}
+
+.tarjeta h3 {
+    font-size: 13px;
+}
+
+.tarjeta p {
+    font-size: 11px;
+    color: grey;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    background-color: #176d51;
+    color: white;
+    padding: 25px 30px;
+}
+
+footer h3 {
+    font-size: 15px;
+}
+
+footer p {
+    font-size: 12px;
+}

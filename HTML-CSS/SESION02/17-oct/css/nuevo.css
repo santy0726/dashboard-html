@@ -1,0 +1,116 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    margin:0;
+    color: #fdfcfc;
+    background-color: #174b62fb;
+}
+
+/* ENCABEZADO */
+header{
+    padding: 15px 30px;
+    border-bottom:2px solid #cccccc ;/* el border - es un borde y tiene las cuuatro posiciones */
+    overflow: hidden; /* para que el encabezado envuelva el menu flotante */
+}
+
+.logo{
+    float: left ; /* el logo se va a al izquierda */
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav{
+    float: right;
+}
+
+nav a{
+    margin-left: 25px;
+    line-height: 28px; /* alinea el texto del logo y del menu */
+    color: #f8f6f6;
+    text-decoration: none; /* elimina la linea del hipervinculo (link) */
+}
+
+.titulo-pagina{
+    text-align: center;
+    margin: 30px 0;
+}
+
+.titulo-pagina h1{
+    font-size: 36px ;
+    margin-bottom: 5px ;
+}
+
+/* Dos columnas */
+.contenedor{
+    margin: 10px 30px 30px 30px ;
+    overflow: hidden;
+}
+
+.formulario{
+    float: left;
+    width: 48%; /* ancho */
+    padding: 25px;
+    border: 2px solid #ffffff;
+    border-radius: 10px; /* Redondea las puntas del marco del cuadro */
+    box-sizing: border-box; /* Evita que el padding y el margin aumenten el tamañoo original */
+}
+
+.info-contacto{
+    float: right;
+    width: 48%;
+    padding: 25px;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Formulario */
+label{
+    display: block; /* cada etiqueta ocupa su propia linea */
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ffffff;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+ button{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: solid 2px #ffffff;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+ }
+
+ button:hover{
+    background-color: aqua;
+ }
+
+  .info-contacto{
+    margin-bottom: 18px;
+  }
+
+  .mapa{
+    height: 360px;
+    line-height: 360px;
+    margin-top: 20px;
+    border: 2px solid #ffffff;
+    border-radius: 6px;
+    color: #32e0f0;
+  }
+
+  footer{
+    clear: both; /* el pie baja debajo de laa columnas */
+    padding: 25px;
+    text-align: center;
+    background-color: #0d2935fb;
+    border-top: 2px solid #ffffff;
+    margin-top: 25px;
+  }
