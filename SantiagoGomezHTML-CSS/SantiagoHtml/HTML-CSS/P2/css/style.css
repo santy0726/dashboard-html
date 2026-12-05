@@ -1,0 +1,180 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    margin:0;
+    color: #000000;
+    background-color: #fbfcfcfb;
+}
+
+/* ENCABEZADO */
+header{
+    background-color: #013c179d;
+    padding: 15px 30px;
+    border-bottom:2px solid #cccccc ;/* el border - es un borde y tiene las cuuatro posiciones */
+    overflow: hidden; /* para que el encabezado envuelva el menu flotante */
+}
+
+.logo{
+    float: left ; /* el logo se va a al izquierda */
+    font-size: 32px;
+    color: white;
+}
+
+nav {
+    float:right;
+    margin-right: 598px;
+}
+
+nav a{
+    float: none;
+    font-size: 16px;
+    margin-left: 25px;
+    padding: 10px;
+    line-height: 28px; /* alinea el texto del logo y del menu */
+    color: #ffffff;
+    text-decoration: none; /* elimina la linea del hipervinculo (link) */
+}
+
+.button-encabezado {
+    float: right;
+    margin: 5px;
+    padding: 5px 10px;
+    border: solid 2px #ffffff;
+    border-radius: 15px;
+    background-color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #176d51;
+    color: white;
+}
+
+.button-encabezado:hover,.inicio button:hover {
+    background-color: #025428fb;
+}
+
+.inicio {
+    background-color: #ededed;
+    padding: 35px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 100px;
+    color: black;
+}
+
+.inicio button{
+    border-radius: 15px;
+    margin: 5px;
+    padding: 5px 10px;
+    border: solid 2px;
+    background-color: #176d51;
+    color: white;
+}
+
+.imagen {
+    font-size: 200px;
+    background: #40edb3;
+    background: radial-gradient(circle,rgba(64, 237, 179, 1) 0%, rgba(48, 42, 42, 1) 100%);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.categorias span {
+    background-color:#fffdfd;
+    border: solid 2px;
+    border-radius: 20px;
+    padding: 7px 20px;
+    font-size: 15px;
+}
+
+main {
+    padding: 20px;
+}
+
+section h2 {
+    padding: 5px 55px;
+}
+
+.articulos {
+    padding: 35px 50px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 100px;
+    color: black;
+}
+
+.tarjeta {
+    overflow: hidden;
+    background-color: white;
+    border: solid 1px;
+    border-radius: 15px;
+}
+
+.fondo-verde {
+    background-color: #14f841;
+}
+
+.fondo-verdoso {
+    background-color: #42ffbd;
+}
+
+.fondo-amarillo {
+    background-color: yellowgreen;
+}
+
+.fondo-azul {
+    background-color: rgb(50, 105, 255);
+}
+
+.fondo-morado {
+    background-color: rgb(211, 30, 211);
+}
+
+.fondo-gris {
+    background-color: grey;
+}
+
+.contenido {
+    align-items: center;
+    margin: 50px;
+}
+
+.contenido p {
+    font-size: 12px;
+}
+
+.fondo-verde,.fondo-verdoso,.fondo-amarillo,.fondo-azul,.fondo-morado,.fondo-gris {
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fondo-verde span,.fondo-verdoso span,.fondo-amarillo span,.fondo-azul span,.fondo-morado span,.fondo-gris span {
+    font-size: 50px;
+}
+
+.categoria {
+    background-color: #30f6fd;
+    color: rgb(0, 0, 0);
+    border: solid 1px;
+    border-radius: 20px;
+    border-color: rgb(8, 8, 15);
+    padding: 8px;
+}
+
+footer {
+    display: flex;
+    gap: 450px;
+    background-color: #176d51;
+    color: white;
+    padding: 15px 30px;
+}
+
